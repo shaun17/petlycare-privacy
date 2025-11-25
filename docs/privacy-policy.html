@@ -1,0 +1,821 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Petly Care 隐私政策 - Privacy Policy">
+    <meta name="theme-color" content="#E8956B">
+    <title>隐私政策 | Privacy Policy - Petly Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #E8956B;
+            --primary-light: #F5B896;
+            --primary-dark: #D47A4F;
+            --bg-warm: #FFF8F3;
+            --bg-cream: #FFFAF6;
+            --text-primary: #2D2D2D;
+            --text-secondary: #666666;
+            --text-muted: #999999;
+            --border-color: #F0E6E0;
+            --shadow: rgba(232, 149, 107, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, var(--bg-warm) 0%, var(--bg-cream) 100%);
+            color: var(--text-primary);
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 16px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px var(--shadow);
+        }
+
+        .brand-name {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .page-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        .effective-date {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        /* Language Switcher */
+        .lang-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .lang-btn {
+            padding: 10px 24px;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            border-radius: 24px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn:hover {
+            background: var(--primary-light);
+            color: white;
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Content */
+        .content {
+            background: white;
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 4px 24px var(--shadow);
+        }
+
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 36px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h2::before {
+            content: '';
+            width: 4px;
+            height: 24px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 24px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+        }
+
+        ul {
+            margin: 16px 0;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: var(--text-secondary);
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            border-bottom: 1px solid var(--primary-light);
+            transition: all 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--primary-dark);
+            border-bottom-color: var(--primary-dark);
+        }
+
+        /* Divider */
+        hr {
+            border: none;
+            height: 2px;
+            background: var(--border-color);
+            margin: 40px 0;
+        }
+
+        /* Footer Note */
+        .footer-note {
+            text-align: center;
+            padding: 24px;
+            margin-top: 32px;
+            background: linear-gradient(135deg, var(--bg-warm) 0%, var(--bg-cream) 100%);
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+        }
+
+        .footer-note p {
+            color: var(--text-primary);
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .footer-note .thanks {
+            color: var(--primary);
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        /* Back Link */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 24px;
+            color: var(--primary);
+            font-weight: 500;
+            text-decoration: none;
+            border: none;
+        }
+
+        .back-link:hover {
+            color: var(--primary-dark);
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .container {
+                padding: 24px 16px;
+            }
+
+            .content {
+                padding: 24px;
+                border-radius: 16px;
+            }
+
+            .page-title {
+                font-size: 26px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .lang-switcher {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .lang-btn {
+                width: 100%;
+                max-width: 200px;
+            }
+        }
+
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-warm: #1A1816;
+                --bg-cream: #1E1C1A;
+                --text-primary: #F5F5F5;
+                --text-secondary: #B0B0B0;
+                --text-muted: #808080;
+                --border-color: #3D3835;
+            }
+
+            .content {
+                background: #242220;
+            }
+
+            .footer-note {
+                background: linear-gradient(135deg, #1A1816 0%, #1E1C1A 100%);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <img src="https://raw.githubusercontent.com/user-attachments/assets/petlycare-logo.png" alt="Petly Care" class="logo" onerror="this.style.display='none'">
+            <div class="brand-name">🐾 Petly Care</div>
+            <h1 class="page-title">隐私政策 | Privacy Policy</h1>
+            <p class="effective-date">生效日期 / Effective Date: 2025年10月25日 / October 25, 2025</p>
+            
+            <div class="lang-switcher">
+                <button class="lang-btn active" onclick="switchLang('zh')">中文</button>
+                <button class="lang-btn" onclick="switchLang('en')">English</button>
+            </div>
+        </header>
+
+        <main class="content">
+            <!-- Chinese Version -->
+            <div id="content-zh" class="lang-content active">
+                <h1>隐私政策</h1>
+                
+                <h2>前言</h2>
+                <p>Petly Care 深知个人信息对您的重要性，我们致力于保护您的隐私。本隐私政策说明我们如何收集、使用、存储和保护您的个人信息。</p>
+
+                <h2>1. 我们收集的信息</h2>
+                
+                <h3>1.1 账户信息</h3>
+                <ul>
+                    <li>电子邮箱地址</li>
+                    <li>昵称和头像（可选）</li>
+                    <li>第三方登录信息（Google、Apple ID）</li>
+                </ul>
+
+                <h3>1.2 宠物信息</h3>
+                <ul>
+                    <li>宠物名称、类型、品种</li>
+                    <li>宠物照片</li>
+                    <li>生日、收养日期等基本信息</li>
+                    <li>健康记录、体重数据</li>
+                </ul>
+
+                <h3>1.3 使用数据</h3>
+                <ul>
+                    <li>应用使用记录</li>
+                    <li>设备信息（型号、操作系统版本）</li>
+                    <li>日志信息</li>
+                </ul>
+
+                <h3>1.4 位置信息</h3>
+                <ul>
+                    <li>仅在您主动添加位置标签时收集</li>
+                    <li>不会在后台收集位置信息</li>
+                </ul>
+
+                <h2>2. 信息的使用</h2>
+                <p>我们使用收集的信息用于：</p>
+
+                <h3>2.1 提供服务</h3>
+                <ul>
+                    <li>展示和管理您的宠物信息</li>
+                    <li>同步数据到云端</li>
+                    <li>发送提醒通知</li>
+                </ul>
+
+                <h3>2.2 改善体验</h3>
+                <ul>
+                    <li>优化应用功能</li>
+                    <li>提供个性化建议</li>
+                    <li>AI 功能处理（需明确授权）</li>
+                </ul>
+
+                <h3>2.3 安全保障</h3>
+                <ul>
+                    <li>检测和防止欺诈</li>
+                    <li>维护服务安全</li>
+                    <li>故障排查</li>
+                </ul>
+
+                <h2>3. 信息的分享</h2>
+
+                <h3>3.1 不会出售您的信息</h3>
+                <p>我们绝不会向第三方出售您的个人信息。</p>
+
+                <h3>3.2 有限的分享场景</h3>
+                <p><strong>云存储服务（Supabase）：</strong></p>
+                <ul>
+                    <li>用于数据存储和同步</li>
+                    <li>符合 GDPR 标准</li>
+                </ul>
+
+                <p><strong>AI 服务商（DeepSeek、Groq）：</strong></p>
+                <ul>
+                    <li>仅在您使用 AI 功能时</li>
+                    <li>只发送必要的上下文信息</li>
+                    <li>不包含个人身份信息</li>
+                </ul>
+
+                <p><strong>法律要求：</strong></p>
+                <ul>
+                    <li>遵守法律法规要求</li>
+                    <li>响应政府合法请求</li>
+                </ul>
+
+                <h2>4. 数据存储与安全</h2>
+
+                <h3>4.1 存储位置</h3>
+                <ul>
+                    <li>数据存储在 Supabase 云服务器</li>
+                    <li>服务器位于海外（具体地区视 Supabase 配置）</li>
+                </ul>
+
+                <h3>4.2 安全措施</h3>
+                <ul>
+                    <li>传输加密（HTTPS/TLS）</li>
+                    <li>数据库访问控制</li>
+                    <li>定期安全审计</li>
+                    <li>Row Level Security (RLS) 权限控制</li>
+                </ul>
+
+                <h3>4.3 数据保留</h3>
+                <ul>
+                    <li>账户存续期间持续保留</li>
+                    <li>删除账户后 30 天内完全删除</li>
+                    <li>备份数据最多保留 90 天</li>
+                </ul>
+
+                <h2>5. 您的权利</h2>
+
+                <h3>5.1 访问权</h3>
+                <ul>
+                    <li>随时查看您的个人信息</li>
+                    <li>导出您的数据</li>
+                </ul>
+
+                <h3>5.2 更正权</h3>
+                <ul>
+                    <li>修改不准确的信息</li>
+                    <li>更新个人资料</li>
+                </ul>
+
+                <h3>5.3 删除权</h3>
+                <ul>
+                    <li>删除特定记录</li>
+                    <li>完全删除账户</li>
+                </ul>
+
+                <h3>5.4 选择权</h3>
+                <ul>
+                    <li>选择是否使用 AI 功能</li>
+                    <li>控制通知偏好</li>
+                    <li>选择数据同步方式</li>
+                </ul>
+
+                <h2>6. 儿童隐私</h2>
+                <ul>
+                    <li>本应用面向 6 岁以上用户</li>
+                    <li>我们不会主动收集儿童信息</li>
+                    <li>如发现误收集，将立即删除</li>
+                </ul>
+
+                <h2>7. Cookies 和追踪技术</h2>
+
+                <h3>7.1 本地存储</h3>
+                <ul>
+                    <li>使用 UserDefaults 存储偏好设置</li>
+                    <li>缓存图片和数据以改善性能</li>
+                </ul>
+
+                <h3>7.2 不使用第三方追踪</h3>
+                <ul>
+                    <li>不使用 Google Analytics 等追踪工具</li>
+                    <li>不进行广告追踪</li>
+                </ul>
+
+                <h2>8. 第三方服务</h2>
+
+                <h3>8.1 集成服务</h3>
+                <p><strong>Supabase（数据存储）：</strong></p>
+                <ul>
+                    <li>隐私政策：<a href="https://supabase.com/privacy" target="_blank">https://supabase.com/privacy</a></li>
+                </ul>
+
+                <p><strong>DeepSeek（AI 服务）：</strong></p>
+                <ul>
+                    <li>隐私政策：请查看 DeepSeek 官网</li>
+                </ul>
+
+                <p><strong>Groq（AI 服务）：</strong></p>
+                <ul>
+                    <li>隐私政策：<a href="https://groq.com/privacy-policy/" target="_blank">https://groq.com/privacy-policy/</a></li>
+                </ul>
+
+                <h3>8.2 第三方责任</h3>
+                <ul>
+                    <li>第三方服务有独立的隐私政策</li>
+                    <li>我们不对第三方行为负责</li>
+                    <li>建议您阅读其隐私政策</li>
+                </ul>
+
+                <h2>9. 国际数据传输</h2>
+                <ul>
+                    <li>您的数据可能被传输到其他国家/地区</li>
+                    <li>我们会确保符合当地法律要求</li>
+                    <li>采取适当的保护措施</li>
+                </ul>
+
+                <h2>10. 隐私政策更新</h2>
+
+                <h3>10.1 更新通知</h3>
+                <ul>
+                    <li>重大变更会在应用内显著位置通知</li>
+                    <li>您可以随时查看最新版本</li>
+                </ul>
+
+                <h3>10.2 生效日期</h3>
+                <ul>
+                    <li>更新后的政策即刻生效</li>
+                    <li>继续使用表示接受新政策</li>
+                </ul>
+
+                <h2>11. 联系我们</h2>
+                <p>如对隐私政策有任何疑问，请通过以下方式联系：</p>
+                <p><strong>应用内反馈：</strong></p>
+                <ul>
+                    <li>个人中心 → 帮助与反馈</li>
+                </ul>
+                <p><strong>电子邮箱：</strong></p>
+                <ul>
+                    <li><a href="mailto:wenmsg@gmail.com">wenmsg@gmail.com</a></li>
+                </ul>
+                <p><strong>响应时间：</strong></p>
+                <ul>
+                    <li>我们将在 7 个工作日内回复</li>
+                </ul>
+
+                <h2>12. 争议解决</h2>
+                <ul>
+                    <li>优先通过友好协商解决</li>
+                    <li>适用中华人民共和国法律</li>
+                    <li>由开发者所在地法院管辖</li>
+                </ul>
+
+                <hr>
+
+                <div class="footer-note">
+                    <p class="thanks">感谢您信任 Petly Care！</p>
+                    <p>我们承诺保护您的隐私安全。</p>
+                    <p style="color: var(--text-muted); font-size: 13px;">最后更新：2025年10月25日</p>
+                </div>
+            </div>
+
+            <!-- English Version -->
+            <div id="content-en" class="lang-content">
+                <h1>Privacy Policy</h1>
+                
+                <h2>Introduction</h2>
+                <p>Petly Care understands the importance of your personal information and is committed to protecting your privacy. This Privacy Policy explains how we collect, use, store, and protect your personal information.</p>
+
+                <h2>1. Information We Collect</h2>
+
+                <h3>1.1 Account Information</h3>
+                <ul>
+                    <li>Email address</li>
+                    <li>Nickname and avatar (optional)</li>
+                    <li>Third-party login information (Google, Apple ID)</li>
+                </ul>
+
+                <h3>1.2 Pet Information</h3>
+                <ul>
+                    <li>Pet name, type, breed</li>
+                    <li>Pet photos</li>
+                    <li>Birthday, adoption date, and other basic information</li>
+                    <li>Health records, weight data</li>
+                </ul>
+
+                <h3>1.3 Usage Data</h3>
+                <ul>
+                    <li>App usage records</li>
+                    <li>Device information (model, OS version)</li>
+                    <li>Log information</li>
+                </ul>
+
+                <h3>1.4 Location Information</h3>
+                <ul>
+                    <li>Only collected when you actively add location tags</li>
+                    <li>We do not collect location information in the background</li>
+                </ul>
+
+                <h2>2. How We Use Information</h2>
+                <p>We use collected information to:</p>
+
+                <h3>2.1 Provide Services</h3>
+                <ul>
+                    <li>Display and manage your pet information</li>
+                    <li>Sync data to the cloud</li>
+                    <li>Send reminder notifications</li>
+                </ul>
+
+                <h3>2.2 Improve Experience</h3>
+                <ul>
+                    <li>Optimize app features</li>
+                    <li>Provide personalized suggestions</li>
+                    <li>AI feature processing (requires explicit authorization)</li>
+                </ul>
+
+                <h3>2.3 Security</h3>
+                <ul>
+                    <li>Detect and prevent fraud</li>
+                    <li>Maintain service security</li>
+                    <li>Troubleshooting</li>
+                </ul>
+
+                <h2>3. Information Sharing</h2>
+
+                <h3>3.1 We Do Not Sell Your Information</h3>
+                <p>We will never sell your personal information to third parties.</p>
+
+                <h3>3.2 Limited Sharing Scenarios</h3>
+                <p><strong>Cloud Storage (Supabase):</strong></p>
+                <ul>
+                    <li>For data storage and synchronization</li>
+                    <li>GDPR compliant</li>
+                </ul>
+
+                <p><strong>AI Service Providers (DeepSeek, Groq):</strong></p>
+                <ul>
+                    <li>Only when you use AI features</li>
+                    <li>Only necessary context information is sent</li>
+                    <li>Does not include personally identifiable information</li>
+                </ul>
+
+                <p><strong>Legal Requirements:</strong></p>
+                <ul>
+                    <li>Comply with laws and regulations</li>
+                    <li>Respond to lawful government requests</li>
+                </ul>
+
+                <h2>4. Data Storage & Security</h2>
+
+                <h3>4.1 Storage Location</h3>
+                <ul>
+                    <li>Data is stored on Supabase cloud servers</li>
+                    <li>Servers are located overseas (specific regions depend on Supabase configuration)</li>
+                </ul>
+
+                <h3>4.2 Security Measures</h3>
+                <ul>
+                    <li>Transmission encryption (HTTPS/TLS)</li>
+                    <li>Database access control</li>
+                    <li>Regular security audits</li>
+                    <li>Row Level Security (RLS) permission control</li>
+                </ul>
+
+                <h3>4.3 Data Retention</h3>
+                <ul>
+                    <li>Retained during account existence</li>
+                    <li>Completely deleted within 30 days after account deletion</li>
+                    <li>Backup data retained for up to 90 days</li>
+                </ul>
+
+                <h2>5. Your Rights</h2>
+
+                <h3>5.1 Right to Access</h3>
+                <ul>
+                    <li>View your personal information at any time</li>
+                    <li>Export your data</li>
+                </ul>
+
+                <h3>5.2 Right to Correction</h3>
+                <ul>
+                    <li>Correct inaccurate information</li>
+                    <li>Update personal profile</li>
+                </ul>
+
+                <h3>5.3 Right to Deletion</h3>
+                <ul>
+                    <li>Delete specific records</li>
+                    <li>Completely delete account</li>
+                </ul>
+
+                <h3>5.4 Right to Choose</h3>
+                <ul>
+                    <li>Choose whether to use AI features</li>
+                    <li>Control notification preferences</li>
+                    <li>Choose data sync methods</li>
+                </ul>
+
+                <h2>6. Children's Privacy</h2>
+                <ul>
+                    <li>This app is intended for users aged 6 and above</li>
+                    <li>We do not knowingly collect children's information</li>
+                    <li>If inadvertently collected, we will delete it immediately</li>
+                </ul>
+
+                <h2>7. Cookies and Tracking Technologies</h2>
+
+                <h3>7.1 Local Storage</h3>
+                <ul>
+                    <li>Use UserDefaults to store preferences</li>
+                    <li>Cache images and data to improve performance</li>
+                </ul>
+
+                <h3>7.2 No Third-Party Tracking</h3>
+                <ul>
+                    <li>Do not use tracking tools like Google Analytics</li>
+                    <li>Do not conduct advertising tracking</li>
+                </ul>
+
+                <h2>8. Third-Party Services</h2>
+
+                <h3>8.1 Integrated Services</h3>
+                <p><strong>Supabase (Data Storage):</strong></p>
+                <ul>
+                    <li>Privacy Policy: <a href="https://supabase.com/privacy" target="_blank">https://supabase.com/privacy</a></li>
+                </ul>
+
+                <p><strong>DeepSeek (AI Service):</strong></p>
+                <ul>
+                    <li>Privacy Policy: Please visit DeepSeek official website</li>
+                </ul>
+
+                <p><strong>Groq (AI Service):</strong></p>
+                <ul>
+                    <li>Privacy Policy: <a href="https://groq.com/privacy-policy/" target="_blank">https://groq.com/privacy-policy/</a></li>
+                </ul>
+
+                <h3>8.2 Third-Party Responsibility</h3>
+                <ul>
+                    <li>Third-party services have independent privacy policies</li>
+                    <li>We are not responsible for third-party actions</li>
+                    <li>We recommend reading their privacy policies</li>
+                </ul>
+
+                <h2>9. International Data Transfers</h2>
+                <ul>
+                    <li>Your data may be transferred to other countries/regions</li>
+                    <li>We ensure compliance with local legal requirements</li>
+                    <li>Appropriate protective measures are taken</li>
+                </ul>
+
+                <h2>10. Privacy Policy Updates</h2>
+
+                <h3>10.1 Update Notifications</h3>
+                <ul>
+                    <li>Significant changes will be notified prominently within the app</li>
+                    <li>You can view the latest version at any time</li>
+                </ul>
+
+                <h3>10.2 Effective Date</h3>
+                <ul>
+                    <li>Updated policy takes effect immediately</li>
+                    <li>Continued use indicates acceptance of the new policy</li>
+                </ul>
+
+                <h2>11. Contact Us</h2>
+                <p>If you have any questions about this Privacy Policy, please contact us:</p>
+                <p><strong>In-App Feedback:</strong></p>
+                <ul>
+                    <li>Profile → Help & Feedback</li>
+                </ul>
+                <p><strong>Email:</strong></p>
+                <ul>
+                    <li><a href="mailto:wenmsg@gmail.com">wenmsg@gmail.com</a></li>
+                </ul>
+                <p><strong>Response Time:</strong></p>
+                <ul>
+                    <li>We will respond within 7 business days</li>
+                </ul>
+
+                <h2>12. Dispute Resolution</h2>
+                <ul>
+                    <li>Priority given to amicable negotiation</li>
+                    <li>Governed by the laws of the People's Republic of China</li>
+                    <li>Jurisdiction in the court where the developer is located</li>
+                </ul>
+
+                <hr>
+
+                <div class="footer-note">
+                    <p class="thanks">Thank you for trusting Petly Care!</p>
+                    <p>We are committed to protecting your privacy and security.</p>
+                    <p style="color: var(--text-muted); font-size: 13px;">Last Updated: October 25, 2025</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            // Update content visibility
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.getElementById('content-' + lang).classList.add('active');
+
+            // Update button states
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // Update HTML lang attribute
+            document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+
+            // Store preference
+            localStorage.setItem('preferred-lang', lang);
+        }
+
+        // Restore language preference on load
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedLang = localStorage.getItem('preferred-lang');
+            if (savedLang) {
+                switchLang(savedLang);
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                    if ((savedLang === 'zh' && btn.textContent === '中文') ||
+                        (savedLang === 'en' && btn.textContent === 'English')) {
+                        btn.classList.add('active');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+

@@ -1,0 +1,639 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Petly Care 服务条款 - Terms of Service">
+    <meta name="theme-color" content="#E8956B">
+    <title>服务条款 | Terms of Service - Petly Care</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #E8956B;
+            --primary-light: #F5B896;
+            --primary-dark: #D47A4F;
+            --bg-warm: #FFF8F3;
+            --bg-cream: #FFFAF6;
+            --text-primary: #2D2D2D;
+            --text-secondary: #666666;
+            --text-muted: #999999;
+            --border-color: #F0E6E0;
+            --shadow: rgba(232, 149, 107, 0.15);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', 'Noto Sans SC', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: linear-gradient(135deg, var(--bg-warm) 0%, var(--bg-cream) 100%);
+            color: var(--text-primary);
+            line-height: 1.8;
+            min-height: 100vh;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 40px 24px;
+        }
+
+        /* Header */
+        .header {
+            text-align: center;
+            margin-bottom: 48px;
+            padding-bottom: 32px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin-bottom: 16px;
+            border-radius: 20px;
+            box-shadow: 0 8px 24px var(--shadow);
+        }
+
+        .brand-name {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .page-title {
+            font-size: 32px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 12px;
+        }
+
+        .effective-date {
+            font-size: 14px;
+            color: var(--text-muted);
+            margin-bottom: 24px;
+        }
+
+        /* Language Switcher */
+        .lang-switcher {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .lang-btn {
+            padding: 10px 24px;
+            border: 2px solid var(--primary);
+            background: transparent;
+            color: var(--primary);
+            border-radius: 24px;
+            font-size: 14px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn:hover {
+            background: var(--primary-light);
+            color: white;
+        }
+
+        .lang-btn.active {
+            background: var(--primary);
+            color: white;
+        }
+
+        /* Content */
+        .content {
+            background: white;
+            border-radius: 24px;
+            padding: 40px;
+            box-shadow: 0 4px 24px var(--shadow);
+        }
+
+        .lang-content {
+            display: none;
+        }
+
+        .lang-content.active {
+            display: block;
+        }
+
+        /* Typography */
+        h1 {
+            font-size: 28px;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 24px;
+            padding-bottom: 16px;
+            border-bottom: 2px solid var(--border-color);
+        }
+
+        h2 {
+            font-size: 22px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 36px;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        h2::before {
+            content: '';
+            width: 4px;
+            height: 24px;
+            background: var(--primary);
+            border-radius: 2px;
+        }
+
+        h3 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-primary);
+            margin-top: 24px;
+            margin-bottom: 12px;
+        }
+
+        p {
+            margin-bottom: 16px;
+            color: var(--text-secondary);
+        }
+
+        ul {
+            margin: 16px 0;
+            padding-left: 24px;
+        }
+
+        li {
+            margin-bottom: 8px;
+            color: var(--text-secondary);
+        }
+
+        strong {
+            color: var(--text-primary);
+            font-weight: 600;
+        }
+
+        a {
+            color: var(--primary);
+            text-decoration: none;
+            border-bottom: 1px solid var(--primary-light);
+            transition: all 0.2s ease;
+        }
+
+        a:hover {
+            color: var(--primary-dark);
+            border-bottom-color: var(--primary-dark);
+        }
+
+        /* Divider */
+        hr {
+            border: none;
+            height: 2px;
+            background: var(--border-color);
+            margin: 40px 0;
+        }
+
+        /* Footer Note */
+        .footer-note {
+            text-align: center;
+            padding: 24px;
+            margin-top: 32px;
+            background: linear-gradient(135deg, var(--bg-warm) 0%, var(--bg-cream) 100%);
+            border-radius: 16px;
+            border: 1px solid var(--border-color);
+        }
+
+        .footer-note p {
+            color: var(--text-primary);
+            font-weight: 500;
+            margin-bottom: 8px;
+        }
+
+        .footer-note .thanks {
+            color: var(--primary);
+            font-size: 18px;
+            font-weight: 600;
+        }
+
+        /* Intro Box */
+        .intro-box {
+            background: linear-gradient(135deg, var(--bg-warm) 0%, var(--bg-cream) 100%);
+            border: 1px solid var(--border-color);
+            border-radius: 16px;
+            padding: 20px 24px;
+            margin-bottom: 24px;
+        }
+
+        .intro-box p {
+            margin: 0;
+            color: var(--text-primary);
+            font-weight: 500;
+        }
+
+        /* Back Link */
+        .back-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 24px;
+            color: var(--primary);
+            font-weight: 500;
+            text-decoration: none;
+            border: none;
+        }
+
+        .back-link:hover {
+            color: var(--primary-dark);
+        }
+
+        /* Responsive */
+        @media (max-width: 640px) {
+            .container {
+                padding: 24px 16px;
+            }
+
+            .content {
+                padding: 24px;
+                border-radius: 16px;
+            }
+
+            .page-title {
+                font-size: 26px;
+            }
+
+            h1 {
+                font-size: 24px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .lang-switcher {
+                flex-direction: column;
+                align-items: center;
+            }
+
+            .lang-btn {
+                width: 100%;
+                max-width: 200px;
+            }
+        }
+
+        /* Dark mode support */
+        @media (prefers-color-scheme: dark) {
+            :root {
+                --bg-warm: #1A1816;
+                --bg-cream: #1E1C1A;
+                --text-primary: #F5F5F5;
+                --text-secondary: #B0B0B0;
+                --text-muted: #808080;
+                --border-color: #3D3835;
+            }
+
+            .content {
+                background: #242220;
+            }
+
+            .footer-note,
+            .intro-box {
+                background: linear-gradient(135deg, #1A1816 0%, #1E1C1A 100%);
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <img src="https://raw.githubusercontent.com/user-attachments/assets/petlycare-logo.png" alt="Petly Care" class="logo" onerror="this.style.display='none'">
+            <div class="brand-name">🐾 Petly Care</div>
+            <h1 class="page-title">服务条款 | Terms of Service</h1>
+            <p class="effective-date">生效日期 / Effective Date: 2025年10月25日 / October 25, 2025</p>
+            
+            <div class="lang-switcher">
+                <button class="lang-btn active" onclick="switchLang('zh')">中文</button>
+                <button class="lang-btn" onclick="switchLang('en')">English</button>
+            </div>
+        </header>
+
+        <main class="content">
+            <!-- Chinese Version -->
+            <div id="content-zh" class="lang-content active">
+                <h1>服务条款</h1>
+                
+                <div class="intro-box">
+                    <p>欢迎使用 Petly Care 宠物管理应用！</p>
+                </div>
+
+                <h2>1. 服务简介</h2>
+                <p>Petly Care 是一款专为宠物主人设计的宠物管理应用，帮助您记录和管理宠物的日常生活、健康数据和重要事件。</p>
+
+                <h2>2. 用户账户</h2>
+
+                <h3>2.1 账户注册</h3>
+                <ul>
+                    <li>您需要创建账户才能使用完整功能</li>
+                    <li>您必须提供真实、准确的信息</li>
+                    <li>您有责任保管好账户密码</li>
+                </ul>
+
+                <h3>2.2 账户安全</h3>
+                <ul>
+                    <li>请勿与他人共享账户信息</li>
+                    <li>如发现账户异常，请立即联系我们</li>
+                </ul>
+
+                <h2>3. 用户内容</h2>
+
+                <h3>3.1 内容所有权</h3>
+                <ul>
+                    <li>您上传的照片、记录等内容归您所有</li>
+                    <li>我们不会未经您同意使用或分享您的内容</li>
+                </ul>
+
+                <h3>3.2 内容责任</h3>
+                <ul>
+                    <li>您需对上传的内容负责</li>
+                    <li>请勿上传违法、侵权或不当内容</li>
+                </ul>
+
+                <h2>4. 服务使用规范</h2>
+                <p>您同意不会：</p>
+                <ul>
+                    <li>滥用或破坏服务</li>
+                    <li>侵犯他人权利</li>
+                    <li>上传恶意内容或病毒</li>
+                    <li>进行任何非法活动</li>
+                </ul>
+
+                <h2>5. 数据与隐私</h2>
+                <ul>
+                    <li>我们重视您的隐私安全</li>
+                    <li>详细信息请查看《<a href="privacy-policy.html">隐私政策</a>》</li>
+                    <li>您的数据存储在 Supabase 云服务中</li>
+                </ul>
+
+                <h2>6. AI 功能说明</h2>
+
+                <h3>6.1 AI 助手</h3>
+                <ul>
+                    <li>本应用使用第三方 AI 服务（DeepSeek、Groq）</li>
+                    <li>AI 建议仅供参考，不构成专业医疗意见</li>
+                    <li>宠物健康问题请咨询专业兽医</li>
+                </ul>
+
+                <h3>6.2 数据处理</h3>
+                <ul>
+                    <li>使用 AI 功能时，相关内容会发送至 AI 服务商</li>
+                    <li>AI 服务商的隐私政策独立于本应用</li>
+                </ul>
+
+                <h2>7. 服务变更与终止</h2>
+
+                <h3>7.1 服务更新</h3>
+                <ul>
+                    <li>我们可能随时更新、修改或终止服务</li>
+                    <li>重大变更会提前通知用户</li>
+                </ul>
+
+                <h3>7.2 账户终止</h3>
+                <ul>
+                    <li>您可以随时删除账户</li>
+                    <li>我们保留暂停或终止违规账户的权利</li>
+                </ul>
+
+                <h2>8. 免责声明</h2>
+                <ul>
+                    <li>本应用"按原样"提供服务</li>
+                    <li>我们不对服务中断、数据丢失等负责</li>
+                    <li>AI 建议不构成专业兽医意见</li>
+                    <li>请定期备份重要数据</li>
+                </ul>
+
+                <h2>9. 责任限制</h2>
+                <p>在法律允许的范围内：</p>
+                <ul>
+                    <li>我们对间接损失不承担责任</li>
+                    <li>总赔偿责任不超过您支付的服务费用</li>
+                </ul>
+
+                <h2>10. 知识产权</h2>
+                <ul>
+                    <li>应用的设计、代码、商标等归开发者所有</li>
+                    <li>未经许可不得复制或修改应用</li>
+                </ul>
+
+                <h2>11. 适用法律</h2>
+                <ul>
+                    <li>本条款受中华人民共和国法律管辖</li>
+                    <li>争议应通过友好协商解决</li>
+                </ul>
+
+                <h2>12. 联系方式</h2>
+                <p>如有疑问或建议，请通过以下方式联系我们：</p>
+                <ul>
+                    <li>应用内反馈功能</li>
+                    <li>邮箱：<a href="mailto:wenmsg@gmail.com">wenmsg@gmail.com</a></li>
+                </ul>
+
+                <h2>13. 条款更新</h2>
+                <ul>
+                    <li>我们可能会不定期更新本条款</li>
+                    <li>更新后的条款将在应用内公布</li>
+                    <li>继续使用即表示接受新条款</li>
+                </ul>
+
+                <hr>
+
+                <div class="footer-note">
+                    <p class="thanks">感谢您选择 Petly Care！</p>
+                    <p>通过使用本应用，您确认已阅读、理解并同意遵守本服务条款。</p>
+                    <p style="color: var(--text-muted); font-size: 13px;">最后更新：2025年10月25日</p>
+                </div>
+            </div>
+
+            <!-- English Version -->
+            <div id="content-en" class="lang-content">
+                <h1>Terms of Service</h1>
+                
+                <div class="intro-box">
+                    <p>Welcome to Petly Care Pet Management App!</p>
+                </div>
+
+                <h2>1. Service Overview</h2>
+                <p>Petly Care is a pet management application designed for pet owners to help you record and manage your pets' daily life, health data, and important events.</p>
+
+                <h2>2. User Accounts</h2>
+
+                <h3>2.1 Account Registration</h3>
+                <ul>
+                    <li>You need to create an account to use the full features</li>
+                    <li>You must provide accurate and truthful information</li>
+                    <li>You are responsible for maintaining account security</li>
+                </ul>
+
+                <h3>2.2 Account Security</h3>
+                <ul>
+                    <li>Do not share your account credentials with others</li>
+                    <li>Contact us immediately if you notice any unusual activity</li>
+                </ul>
+
+                <h2>3. User Content</h2>
+
+                <h3>3.1 Content Ownership</h3>
+                <ul>
+                    <li>You own the photos, records, and other content you upload</li>
+                    <li>We will not use or share your content without your consent</li>
+                </ul>
+
+                <h3>3.2 Content Responsibility</h3>
+                <ul>
+                    <li>You are responsible for the content you upload</li>
+                    <li>Do not upload illegal, infringing, or inappropriate content</li>
+                </ul>
+
+                <h2>4. Service Usage Guidelines</h2>
+                <p>You agree not to:</p>
+                <ul>
+                    <li>Abuse or disrupt the service</li>
+                    <li>Infringe on others' rights</li>
+                    <li>Upload malicious content or viruses</li>
+                    <li>Engage in any illegal activities</li>
+                </ul>
+
+                <h2>5. Data & Privacy</h2>
+                <ul>
+                    <li>We value your privacy and security</li>
+                    <li>Please refer to our <a href="privacy-policy.html">Privacy Policy</a> for details</li>
+                    <li>Your data is stored on Supabase cloud services</li>
+                </ul>
+
+                <h2>6. AI Features</h2>
+
+                <h3>6.1 AI Assistant</h3>
+                <ul>
+                    <li>This app uses third-party AI services (DeepSeek, Groq)</li>
+                    <li>AI suggestions are for reference only and do not constitute professional medical advice</li>
+                    <li>Please consult a professional veterinarian for pet health issues</li>
+                </ul>
+
+                <h3>6.2 Data Processing</h3>
+                <ul>
+                    <li>When using AI features, relevant content is sent to AI service providers</li>
+                    <li>AI service providers have their own privacy policies separate from this app</li>
+                </ul>
+
+                <h2>7. Service Changes & Termination</h2>
+
+                <h3>7.1 Service Updates</h3>
+                <ul>
+                    <li>We may update, modify, or terminate the service at any time</li>
+                    <li>Users will be notified in advance of major changes</li>
+                </ul>
+
+                <h3>7.2 Account Termination</h3>
+                <ul>
+                    <li>You may delete your account at any time</li>
+                    <li>We reserve the right to suspend or terminate accounts that violate our terms</li>
+                </ul>
+
+                <h2>8. Disclaimer</h2>
+                <ul>
+                    <li>This app is provided "as is"</li>
+                    <li>We are not responsible for service interruptions or data loss</li>
+                    <li>AI suggestions do not constitute professional veterinary advice</li>
+                    <li>Please back up important data regularly</li>
+                </ul>
+
+                <h2>9. Limitation of Liability</h2>
+                <p>To the extent permitted by law:</p>
+                <ul>
+                    <li>We are not liable for indirect damages</li>
+                    <li>Total liability shall not exceed the service fees you have paid</li>
+                </ul>
+
+                <h2>10. Intellectual Property</h2>
+                <ul>
+                    <li>The app's design, code, trademarks, etc. belong to the developer</li>
+                    <li>Unauthorized copying or modification of the app is prohibited</li>
+                </ul>
+
+                <h2>11. Governing Law</h2>
+                <ul>
+                    <li>These terms are governed by the laws of the People's Republic of China</li>
+                    <li>Disputes should be resolved through friendly negotiation</li>
+                </ul>
+
+                <h2>12. Contact Information</h2>
+                <p>For questions or suggestions, please contact us:</p>
+                <ul>
+                    <li>In-app feedback feature</li>
+                    <li>Email: <a href="mailto:wenmsg@gmail.com">wenmsg@gmail.com</a></li>
+                </ul>
+
+                <h2>13. Terms Updates</h2>
+                <ul>
+                    <li>We may update these terms from time to time</li>
+                    <li>Updated terms will be published within the app</li>
+                    <li>Continued use indicates acceptance of the new terms</li>
+                </ul>
+
+                <hr>
+
+                <div class="footer-note">
+                    <p class="thanks">Thank you for choosing Petly Care!</p>
+                    <p>By using this app, you confirm that you have read, understood, and agree to abide by these Terms of Service.</p>
+                    <p style="color: var(--text-muted); font-size: 13px;">Last Updated: October 25, 2025</p>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script>
+        function switchLang(lang) {
+            // Update content visibility
+            document.querySelectorAll('.lang-content').forEach(el => {
+                el.classList.remove('active');
+            });
+            document.getElementById('content-' + lang).classList.add('active');
+
+            // Update button states
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+
+            // Update HTML lang attribute
+            document.documentElement.lang = lang === 'zh' ? 'zh-CN' : 'en';
+
+            // Store preference
+            localStorage.setItem('preferred-lang', lang);
+        }
+
+        // Restore language preference on load
+        document.addEventListener('DOMContentLoaded', function() {
+            const savedLang = localStorage.getItem('preferred-lang');
+            if (savedLang) {
+                switchLang(savedLang);
+                document.querySelectorAll('.lang-btn').forEach(btn => {
+                    btn.classList.remove('active');
+                    if ((savedLang === 'zh' && btn.textContent === '中文') ||
+                        (savedLang === 'en' && btn.textContent === 'English')) {
+                        btn.classList.add('active');
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+</html>
+
